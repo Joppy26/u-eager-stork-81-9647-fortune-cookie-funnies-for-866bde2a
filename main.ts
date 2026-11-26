@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-const LINE = "Your code will work on the first try. Nobody will believe you, least of all you.";
+// The cookie knows: the bug only behaves while nobody is watching.
+const LINE = "A bug you cannot reproduce will fix itself the moment you show it to someone else.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
